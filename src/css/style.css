@@ -1,0 +1,57 @@
+img {
+        width: 450px;
+        height: 450px;
+    }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Titillium Web", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+
+h2 {
+    font-size: 1.3rem;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.botao-comprar {
+    font-style: italic;
+}
+
+#especificacoes {
+    font-style: italic;
+}
+
+section h2 {
+    font-style: italic;
+}
+
+aside > h3 {
+    font-style: italic;
+}
+
+p + p {
+    font-style: italic;
+}
+
+input [type="email"] {
+    color: aquamarine;
+}
+
+button:hover {
+    background-color: gray;
+    color: white;
+}
+
+h1::first-letter {
+    color: rgb(170, 170, 6);
+}
